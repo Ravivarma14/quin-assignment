@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/navgraph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.rvcn.quinassignment.ui.home.HomeFragment"
+        android:label="Home">
+
+        <action
+            android:id="@+id/action_home_to_searchResults"
+            app:destination="@id/searchResultsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/searchResultsFragment"
+        android:name="com.rvcn.quinassignment.ui.search.SearchFragment">
+<!--
+        <action
+            android:id="@+id/action_searchFragment_to_weatherFragment"
+            app:destination="@id/weatherFragment" />-->
+
+        <argument
+            android:name="cityName"
+            app:argType="string" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/weatherFragment"
+        android:name="com.rvcn.quinassignment.ui.weather.WeatherFragment"
+        android:label="Weather">
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/savedCitiesFragment"
+        android:name="com.rvcn.quinassignment.ui.savedcities.SavedCitiesFragment"
+        android:label="Saved Cities"/>
+
+
+</navigation>
